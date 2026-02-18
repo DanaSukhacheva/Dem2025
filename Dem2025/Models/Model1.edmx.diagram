@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="b1883849872048a7a92cc492b3bd47a0" Name="Diagram1">
+        <EntityTypeShape EntityType="DemoExamModel.Categories" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoExamModel.Manufacturer" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoExamModel.OrderDeliveryPlaces" Width="1.5" PointX="3" PointY="6.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoExamModel.Orders" Width="1.5" PointX="5.25" PointY="1.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoExamModel.OrderStatuses" Width="1.5" PointX="3" PointY="9" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoExamModel.Products" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoExamModel.ProductTypes" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoExamModel.Roles" Width="1.5" PointX="0.75" PointY="14" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoExamModel.Suppliers" Width="1.5" PointX="0.75" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoExamModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoExamModel.Users" Width="1.5" PointX="3" PointY="13.375" IsExpanded="true" />
+        <AssociationConnector Association="DemoExamModel.FK_Products_Categories" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoExamModel.FK_Products_Manufacturer" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoExamModel.FK_Orders_OrderDeliveryPlaces" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoExamModel.FK_Orders_OrderStatuses" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoExamModel.FK_Orders_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoExamModel.FK_Orders_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoExamModel.FK_Products_ProductTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoExamModel.FK_Products_Suppliers" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoExamModel.FK_Users_Roles" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
